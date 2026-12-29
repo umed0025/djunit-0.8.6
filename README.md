@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリはアーカイブ済みです。アーカイブ中は Dependabot の脆弱性検知が動かず、警告も表示されません。使う時はアーカイブを解除し、Settings で Dependabot alerts が有効かを確認してください。表示された脆弱性に対応してから使ってください。
+
 djunit 0.8.6 for eclipse 4.5.2
 ====
 
